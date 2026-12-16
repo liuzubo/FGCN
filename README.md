@@ -19,4 +19,4 @@ FEM-Graph Convolutional Network for Deformation Field Estimation of Slope with L
 
 ----
 训练集的最大单点实际变形误差达到123.4mm，测试集单点实际与模拟的变形误差达到95.6mm。
-代码展示了从数据匹配到运行结果的完整代码。
+文件展示了从数据匹配到运行结果的完整过程，具体的参数如何设置的请参考代码文件。
