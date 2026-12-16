@@ -16,3 +16,7 @@ FEM-Graph Convolutional Network for Deformation Field Estimation of Slope with L
 |------------------|-----------|--------------|------------------------------|
 | TP-06 | Measured displacement | 125.3 | 138.3 |
 | TPXZ-04 | Measured displacement | 70.9 | 130.9 |
+
+----
+训练集的最大单点实际变形误差达到123.4mm，测试集单点实际与模拟的变形误差达到95.6mm。
+代码展示了从数据匹配到运行结果的完整代码。
